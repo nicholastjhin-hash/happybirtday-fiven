@@ -27,7 +27,7 @@ jobs:
 
       - run: flutter pub get
 
-      - - run: flutter build web --release --base-href /happybirtday-fiven/
+      - run: flutter build web --release --base-href /happybirtday-fiven/
 
       - uses: actions/upload-pages-artifact@v3
         with:
