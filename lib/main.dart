@@ -241,7 +241,7 @@ class _BirthdayScreenState extends State<BirthdayScreen> with TickerProviderStat
                 const Align(
                   alignment: Alignment.centerRight,
                   child: Text(
-                    'Dari Sahabatmu,\n— Nico Ganteng 😎',
+                    'Dari gt\n— Nico Ganteng 😎',
                     style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Color(0xFF1E438A)),
                   ),
                 ),
